@@ -1,0 +1,22 @@
+
+name: BlockDropGuns
+version: 1.0.0
+main: com.blockdropguns.BlockDropGuns
+api-version: '1.21'
+author: OpenAI
+description: Blocks can drop custom Minecraft gun items.
+
+commands:
+  blockdropguns:
+    aliases: [bdg]
+    description: Main BlockDropGuns command
+
+permissions:
+  blockdropguns.use:
+    default: true
+  blockdropguns.admin:
+    default: op
+  blockdropguns.give:
+    default: op
+  blockdropguns.reload:
+    default: op

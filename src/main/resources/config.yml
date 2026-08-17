@@ -1,0 +1,12 @@
+
+settings:
+  enabled: true
+  drop-chance: 5
+
+guns:
+  pistol:
+    damage: 5
+    cooldown: 10
+  shotgun:
+    damage: 3
+    cooldown: 30
